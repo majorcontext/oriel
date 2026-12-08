@@ -1,4 +1,4 @@
-module github.com/majorcontext/oriel
+module go.majorcontext.com/oriel
 
 go 1.27
 
